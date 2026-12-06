@@ -1,0 +1,20 @@
+<div align="center">
+
+<img src="./profile/assets/hero-banner.svg" alt="Lessgravity Organization" width="100%" />
+
+<h3>Профиль и общие стандарты организации <a href="https://github.com/lesgravity">Lessgravity</a></h3>
+
+<p>
+  <a href="https://github.com/lesgravity"><strong>Обзор организации →</strong></a> ·
+  <a href="https://github.com/lesgravity/Lessgravity">Desktop &amp; Web</a> ·
+  <a href="https://github.com/lesgravity/lessgravity-engine">Engine Server</a> ·
+  <a href="https://github.com/lesgravity/lessgravity-antigravity-fix">Antigravity Fix</a>
+</p>
+
+</div>
+
+## Содержимое репозитория
+
+- [`profile/README.md`](./profile/README.md) — публичная витрина организации [github.com/lesgravity](https://github.com/lesgravity).
+- [`profile/assets/`](./profile/assets/) — векторный баннер и визуальные разделители в фирменном стиле Lessgravity.
+- [`SECURITY.md`](./SECURITY.md) — единая политика безопасности для всех репозиториев организации.
