@@ -1,0 +1,19 @@
+name: Сообщить об ошибке
+description: Опишите проблему и шаги воспроизведения.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Описание ошибки и шаги воспроизведения
+      description: Не прикладывайте API-ключи, OAuth-токены и прокси-пароли.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Версия, платформа и логи
+      render: shell
+    validations:
+      required: false

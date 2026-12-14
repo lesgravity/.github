@@ -1,0 +1,11 @@
+name: Предложить улучшение
+description: Предложите новую возможность для экосистемы Lessgravity.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Описание идеи и сценария использования
+    validations:
+      required: true

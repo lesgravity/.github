@@ -18,3 +18,6 @@
 - [`profile/README.md`](./profile/README.md) — публичная витрина организации [github.com/lesgravity](https://github.com/lesgravity).
 - [`profile/assets/`](./profile/assets/) — векторный баннер и визуальные разделители в фирменном стиле Lessgravity.
 - [`SECURITY.md`](./SECURITY.md) — единая политика безопасности для всех репозиториев организации.
+- [`CODE_OF_CONDUCT.md`](./CODE_OF_CONDUCT.md) — кодекс поведения сообщества Lessgravity.
+- [`CONTRIBUTING.md`](./CONTRIBUTING.md) — общие правила участия в разработке.
+- [`ISSUE_TEMPLATE/`](./ISSUE_TEMPLATE/) и [`PULL_REQUEST_TEMPLATE.md`](./PULL_REQUEST_TEMPLATE.md) — единые шаблоны Issues и Pull Requests по умолчанию для организации.

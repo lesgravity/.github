@@ -14,7 +14,7 @@
 
 <br/>
 
-> **Один автономный центр управления для всех ваших AI-моделей, аккаунтов, агентов и плагинов — полностью на вашем сервере, 24/7, без лимитов экосистем и сетевых границ.**
+> **Один автономный центр управления для всех ваших AI-моделей, локальных LLM, аккаунтов, харнессов и плагинов — на вашем сервере, 24/7, без лимитов экосистем и сетевых границ.**
 
 </div>
 
@@ -35,10 +35,10 @@
       </p>
       <p>Флагманский кросс-AI клиент и панель управления движком с интерфейсом нового поколения.</p>
       <ul>
-        <li><strong>Агентское рабочее пространство</strong> — чат с thinking/signatures, интерактивные вопросы, очередь <em>Pull Messages</em>, мульти-терминалы и diff-просмотрщик.</li>
-        <li><strong>Мультивалютная аналитика квот</strong> — живые квоты (5ч + неделя), балансы, расходы 24ч / 14д и обзор квот по пользователям.</li>
-        <li><strong>Менеджер плагинов и скиллов</strong> — установка из GitHub и локальных папок, <em>Для себя 24/7</em> и <em>Для всех</em>, совместимость с Claude Code.</li>
-        <li><strong>PC Bridge &amp; импорт сессий</strong> — безопасный доступ к локальным проектам с подтверждением и перенос истории из других AI-клиентов.</li>
+        <li><strong>Платформа харнессов в чате</strong> — встроенный <strong>Vanilla</strong> + подключаемые <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (в песочнице или на ПК) через единый роутинг движка.</li>
+        <li><strong>Агентское рабочее пространство</strong> — субагенты с выбором модели и общими чатами, очередь <em>Pull Messages</em>, мульти-терминалы, предпросмотр и Drag-and-Drop из песочницы.</li>
+        <li><strong>Мультивалютная аналитика и локальные LLM</strong> — живые квоты (5ч + неделя), балансы, расходы 24ч / 14д и автопоиск Ollama / LM Studio на сервере и ПК.</li>
+        <li><strong>Плагины и харнессы</strong> — нативные плагины для Vanilla и каждого харнесса, авто-иконки, теги, сортировка GitHub и редактор настроек.</li>
       </ul>
       <p>
         <a href="https://github.com/lesgravity/Lessgravity/releases/latest"><strong>Скачать Desktop-релиз →</strong></a>
@@ -49,14 +49,14 @@
       <p>
         <a href="https://github.com/lesgravity/lessgravity-engine/releases"><img src="https://img.shields.io/github/v/release/lesgravity/lessgravity-engine?color=10b981&label=docker" alt="Engine release"/></a>
         <img src="https://img.shields.io/badge/Node.js%2022-Fastify-339933" alt="Node + Fastify"/>
-        <img src="https://img.shields.io/badge/PostgreSQL-sing--box-336791" alt="PostgreSQL + sing-box"/>
+        <img src="https://img.shields.io/badge/PostgreSQL-bwrap%20%C2%B7%20sing--box-336791" alt="PostgreSQL + bwrap + sing-box"/>
       </p>
       <p>Автономный self-hosted сервер 24/7 в одном Docker-образе со встроенным Web UI.</p>
       <ul>
-        <li><strong>Унифицированный AI-шлюз</strong> — OpenAI, Anthropic и Gemini API с авторотацией пулов аккаунтов, умным failover и учётом кэш-токенов.</li>
-        <li><strong>Антиблокировочный роутер <code>sing-box</code></strong> — HTTP, SOCKS5, VLESS Reality, Shadowsocks, Trojan, Hysteria2, подписки и привязка стран/прокси к аккаунтам.</li>
-        <li><strong>Изолированные песочницы и оркестратор</strong> — jail-контейнеры проектов, субагенты, живой MCP, хуки и автоматическое сжатие контекста.</li>
-        <li><strong>Multi-user RBAC &amp; Self-Updater</strong> — роли, персональные ключи, шифрованное хранилище в PostgreSQL и обновление сервера в 1 клик.</li>
+        <li><strong>Единый мультипротокольный AI-шлюз</strong> — <code>/v1/messages</code>, <code>/v1/responses</code>, <code>/v1/chat/completions</code>, <code>/v1beta</code> с авторотацией аккаунтов, failover, граф-оркестраторами и эфемерными <code>lg_gw_*</code> токенами.</li>
+        <li><strong>Прокси-роутер <code>sing-box</code> / <code>xray</code></strong> — HTTP, SOCKS5, VLESS Reality (<code>finalmask</code>), SS, Trojan, Hysteria2, строгая изоляция «1 IP на провайдера» и DoH.</li>
+        <li><strong>Изоляция песочницы <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, сброс capabilities, защита симлинков и командно-индексированные терминалы.</li>
+        <li><strong>Multi-user RBAC &amp; автономный Self-Updater</strong> — роли, персональные ключи, AES-256-GCM vault в PostgreSQL и автообновление с откатом.</li>
       </ul>
       <p>
         <a href="https://github.com/lesgravity/lessgravity-engine/pkgs/container/lessgravity-engine"><strong>Образ Docker (GHCR) →</strong></a>
@@ -69,7 +69,7 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Официальные плагины и Plugin Platform v2
+## Официальные плагины и платформы расширений
 
 <table>
   <tr>
@@ -86,24 +86,23 @@
         pure-Node загрузчик официального VSIX <code>google.google-antigravity</code>, прямой JS re-export <code>activate()</code>/<code>deactivate()</code>,
         нативный ConnectRPC-мост в <code>agy --hub</code> (<code>StreamModelResponse</code> / <code>GetModelResponse</code>),
         динамический резолв моделей (включая <code>gemini-4-neon</code> и effort-уровни) через <code>GetCascadeModelConfigData</code>,
-        изолированный <code>HOME</code> на каждый аккаунт из раздела «Аккаунты», прозрачный OAuth/квоты/выход и оффлайн-откат версий.
+        изолированный <code>HOME</code> на каждый аккаунт, прозрачный OAuth/квоты/выход и оффлайн-откат версий.
       </p>
       <p>
-        <strong>Установка в Lessgravity:</strong> <code>Плагины → Импорт → https://github.com/lesgravity/lessgravity-antigravity-fix</code>
+        <strong>Установка в Lessgravity:</strong> <code>Плагины и Харнессы → Lessgravity · Vanilla → Установить плагин → https://github.com/lesgravity/lessgravity-antigravity-fix</code>
       </p>
     </td>
   </tr>
 </table>
 
-### Возможности Plugin Platform v2
+### Платформа харнессов и нативных плагинов
 
 | Уровень | Что даёт разработчикам и пользователям |
 | :--- | :--- |
-| **Области установки 24/7** | **Для всех (`global`)** — общий сервис для команды; **Для себя (`user`)** — изолированный раннер пользователя на сервере, который работает даже при выключенном ПК. |
-| **4 среды выполнения (`runtime`)** | `sandbox` (скиллы, правила, MCP, субагенты) · `server` (изолированный воркер 24/7, боты, webhooks) · `desktop` (VSIX / локальные утилиты) · `cross-platform` (серверное ядро + desktop-ассеты). |
-| **Provider Middleware** | Перехват `beforeRequest` / `afterResponse`, подмена транспорта/заголовков (`replaceHeaders`), делегирование OAuth, синхронизации квот и fail-closed защита. |
-| **Совместимость с Claude Code** | Нативная поддержка `.claude-plugin/plugin.json`, `SKILL.md`, `commands/*.md`, `agents/*.md`, `rules/*.md`, `.mcp.json` и `hooks/hooks.json`. |
-| **Каталог плагинов GitHub** | Добавьте топик **`lessgravity-plugin`** в свой репозиторий — он автоматически окажется в топе встроенного поиска плагинов Lessgravity. |
+| **Нативные плагины Lessgravity (`Vanilla`)** | Формат `lessgravity-plugin.json`: 4 среды (`sandbox`, `server`, `desktop`, `cross-platform`), 24/7-сервисы (**Для всех** / **Для себя**), `provider.beforeRequest` middleware, HTTP-маршруты, MCP, скиллы и `settingsSchema`. |
+| **Подключаемые харнессы** | **Claude Code**, **OpenAI Codex**, **OpenCode**, **Gemini CLI** устанавливаются по желанию в изолированную среду Engine (или запускаются на ПК), а их плагины ставятся нативно внутрь выбранного харнесса без прослоек совместимости. |
+| **Единый роутинг моделей** | Любой харнесс получает доступ к моделям строго через шлюз Engine (`lg_gw_*`, `gateway_only`) — прокси, балансировка аккаунтов, квоты и failover работают одинаково для Vanilla, харнессов и внешних IDE. |
+| **Каталог плагинов GitHub** | Добавьте топик **`lessgravity-plugin`** в свой репозиторий — он автоматически окажется в топе поиска плагинов Lessgravity с автоподгрузкой иконки и тегов. |
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -116,46 +115,41 @@ flowchart TB
     subgraph Clients["Клиенты"]
         Desktop["🖥️ Lessgravity Desktop\n(Electron 35 · macOS / Win / Linux)"]
         Web["🌐 Embedded Web UI\n(React 19 · любой браузер)"]
-        API["🔌 Внешние IDE и скрипты\n(OpenAI / Anthropic / Gemini API)"]
+        API["🔌 Внешние IDE и CLI\n(Anthropic / OpenAI / Responses / Gemini)"]
     end
 
     subgraph Engine["⚙️ Lessgravity Engine (Docker 24/7 · Node 22 + Fastify)"]
-        Gateway["AI Gateway & Multi-Account Router\n(Failover · Quotas · Multi-Currency Pricing)"]
-        Agent["Agent Core & Orchestrator\n(Jailed Sandbox · Multi-Terminals · MCP · Skills)"]
-        Plugins["Plugin Platform v2 Workers\n(global / user 24/7 · Provider Middleware)"]
-        Singbox["Anti-Block Router (sing-box)\n(VLESS Reality · SS · Trojan · Hysteria2)"]
+        Gateway["Unified AI Gateway & Router\n(Failover · Quotas · Graph Orchestrator · FX)"]
+        Harnesses["Agent Core (Vanilla) & Harnesses\n(Claude Code · Codex · OpenCode · Gemini CLI)"]
+        Sandbox["Strict Sandbox (bwrap + UID jail)\n(Multi-Terminals · Subagents · MCP)"]
+        Plugins["Native Plugins v2 Workers\n(global / user 24/7 · Provider Middleware)"]
+        Singbox["Anti-Block Router (sing-box / xray)\n(1-IP Isolation · VLESS Reality · DoH)"]
         DB[("PostgreSQL + Encrypted Vault")]
     end
 
-    subgraph Extensions["🧩 Официальные и сторонние плагины"]
-        AgyFix["lessgravity-antigravity-fix\n(Unmodified VSIX + agy --hub ConnectRPC)"]
-        Community["Claude Code / Lessgravity Plugins\n(Bots · Skills · MCP · Webhooks)"]
-    end
-
-    subgraph Providers["☁️ AI Провайдеры"]
+    subgraph Providers["☁️ AI Провайдеры и локальные LLM"]
         Google["Google Antigravity / Gemini"]
         Claude["Anthropic / Claude"]
         OpenAI["OpenAI / Codex / Copilot"]
-        More["DeepSeek · ZCode · GLM · OpenRouter · Custom"]
+        Local["Ollama · LM Studio · vLLM · DeepSeek · OpenRouter"]
     end
 
     Desktop <-->|"HTTP / WS + PC Bridge"| Gateway
-    Desktop <-->|"Sessions & Sandbox"| Agent
+    Desktop <-->|"Sessions & Harnesses"| Harnesses
     Web <--> Gateway
     API --> Gateway
 
     Gateway <--> DB
-    Agent <--> Gateway
-    Agent <--> Plugins
+    Harnesses <-->|"Scoped lg_gw_* token"| Gateway
+    Harnesses <--> Sandbox
+    Harnesses <--> Plugins
     Gateway <-->|"Fail-closed middleware"| Plugins
-    Plugins <--> AgyFix
-    Plugins <--> Community
 
-    AgyFix -->|"Native agy --hub"| Google
+    Plugins -->|"agy --hub"| Google
     Gateway --> Singbox
     Singbox --> Claude
     Singbox --> OpenAI
-    Singbox --> More
+    Gateway --> Local
 ```
 
 <p align="center">
@@ -174,7 +168,7 @@ flowchart TB
 ![DeepSeek](https://img.shields.io/badge/DeepSeek-4d6bfe?style=flat-square)
 ![ZCode / GLM](https://img.shields.io/badge/ZCode%20%2F%20GLM-6366f1?style=flat-square)
 ![OpenRouter](https://img.shields.io/badge/OpenRouter-7c3aed?style=flat-square)
-![xAI & Kimi](https://img.shields.io/badge/xAI%20%C2%B7%20Kimi%20%C2%B7%20Custom-334155?style=flat-square)
+![Local LLMs](https://img.shields.io/badge/Ollama%20%C2%B7%20LM%20Studio%20%C2%B7%20vLLM-10b981?style=flat-square)
 ![MCP](https://img.shields.io/badge/Model%20Context%20Protocol-0ea5e9?style=flat-square)
 
 </div>
@@ -191,7 +185,7 @@ flowchart TB
 docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 ```
 
-Подробный `docker-compose.yml` и настройка `.env` — в репозитории [**`lesgravity/lessgravity-engine`**](https://github.com/lesgravity/lessgravity-engine). После старта Web UI доступен сразу по адресу сервера, а Desktop-приложение подключается к нему в один клик.
+Подробный `docker-compose.yml` и настройка `.env` — в репозитории [**`lesgravity/lessgravity-engine`**](https://github.com/lesgravity/lessgravity-engine). После старта Web UI доступен сразу по адресу сервера, а Desktop-приложение подключается в один клик.
 
 ### 2. Скачайте Desktop-приложение
 
@@ -199,9 +193,9 @@ docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 
 > **[→ Перейти к релизам Lessgravity Desktop](https://github.com/lesgravity/Lessgravity/releases/latest)**
 
-### 3. Подключите официальные плагины
+### 3. Подключите плагины и харнессы
 
-Откройте **Плагины → Импорт** в приложении и вставьте ссылку на любой плагин Lessgravity или Claude Code (например, `https://github.com/lesgravity/lessgravity-antigravity-fix`).
+Откройте **Плагины и Харнессы** в приложении, чтобы установить нативные плагины Lessgravity (например, `https://github.com/lesgravity/lessgravity-antigravity-fix`) или подключить **Claude Code / Codex / OpenCode / Gemini CLI**.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -209,8 +203,8 @@ docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 
 ## Инженерные принципы
 
-- **Двузначная совместимость `MAJOR.MINOR`** — клиент и сервер с одинаковым `MAJOR` гарантированно совместимы; несовместимость автоматически запускает безопасное обновление до последней общей версии.
-- **Безопасность по умолчанию** — шифрованный vault в PostgreSQL, жёсткая изоляция песочниц и пользовательских плагинов, SSRF-фильтры, fail-closed middleware и запрет утечек секретов.
+- **Двузначная совместимость `MAJOR.MINOR`** — клиент и сервер с одинаковым `MAJOR` гарантированно совместимы; обновления доставляются автоматически с защитой от повторных загрузок и автооткатом.
+- **Безопасность по умолчанию** — шифрованный vault в PostgreSQL, изоляция `bwrap` + unique-UID на уровне ядра Linux, scoped `lg_gw_*` токены для харнессов, SSRF-фильтры и fail-closed middleware.
 - **Автономность 24/7** — сессии, квоты, плагины и прокси-маршрутизация живут на сервере; Desktop-приложение можно закрыть в любой момент и вернуться с любого устройства.
 - **Открытый исходный код** — все ключевые компоненты распространяются под лицензией MIT с открытыми автотестами и прозрачным CI/CD.
 
@@ -220,7 +214,7 @@ docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 
 <div align="center">
 
-**[Desktop & Web](https://github.com/lesgravity/Lessgravity)** · **[Engine Server](https://github.com/lesgravity/lessgravity-engine)** · **[Antigravity Fix Plugin](https://github.com/lesgravity/lessgravity-antigravity-fix)** · **[Docker Packages](https://github.com/orgs/lesgravity/packages)** · **[Security Policy](https://github.com/lesgravity/.github/blob/main/SECURITY.md)**
+**[Desktop & Web](https://github.com/lesgravity/Lessgravity)** · **[Engine Server](https://github.com/lesgravity/lessgravity-engine)** · **[Antigravity Fix Plugin](https://github.com/lesgravity/lessgravity-antigravity-fix)** · **[Docker Packages](https://github.com/orgs/lesgravity/packages)** · **[Contributing](https://github.com/lesgravity/.github/blob/main/CONTRIBUTING.md)** · **[Code of Conduct](https://github.com/lesgravity/.github/blob/main/CODE_OF_CONDUCT.md)** · **[Security Policy](https://github.com/lesgravity/.github/blob/main/SECURITY.md)**
 
 <sub>Built with precision by <strong>Lessgravity</strong> · Open-Source under MIT License</sub>
 
