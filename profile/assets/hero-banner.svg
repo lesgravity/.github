@@ -1,81 +1,100 @@
 <svg width="1200" height="360" viewBox="0 0 1200 360" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Lessgravity — Zero Gravity. Unlimited AI Control.">
   <defs>
+    <!-- Monolith Obsidian Canvas (RAL 9017 Traffic Black -> Pure Black) -->
     <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#14162b"/>
-      <stop offset="50%" stop-color="#0c0e1c"/>
-      <stop offset="100%" stop-color="#070810"/>
+      <stop offset="0%" stop-color="#1b1b20"/>
+      <stop offset="46%" stop-color="#101014"/>
+      <stop offset="100%" stop-color="#050507"/>
     </linearGradient>
 
-    <radialGradient id="aura-cyan" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1035 62) rotate(148) scale(520 340)">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.24"/>
-      <stop offset="48%" stop-color="#6366f1" stop-opacity="0.11"/>
-      <stop offset="100%" stop-color="#070810" stop-opacity="0"/>
+    <!-- Studio Overhead Specular Wash -->
+    <radialGradient id="top-sheen" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(520 0) rotate(90) scale(240 620)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.085"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
 
-    <radialGradient id="aura-violet" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(175 280) rotate(-20) scale(460 300)">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.26"/>
-      <stop offset="55%" stop-color="#4f46e5" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#070810" stop-opacity="0"/>
+    <!-- Subtle Titanium Edge Highlight (Right Architecture) -->
+    <radialGradient id="right-depth" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 180) rotate(135) scale(360 280)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.06"/>
+      <stop offset="60%" stop-color="#a1a1aa" stop-opacity="0.015"/>
+      <stop offset="100%" stop-color="#050507" stop-opacity="0"/>
     </radialGradient>
 
+    <!-- Outer Bevel Frame -->
     <linearGradient id="frame-stroke" x1="0" y1="0" x2="1200" y2="360" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.62"/>
-      <stop offset="50%" stop-color="#6366f1" stop-opacity="0.34"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.65"/>
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.34"/>
+      <stop offset="38%" stop-color="#71717a" stop-opacity="0.16"/>
+      <stop offset="72%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#52525b" stop-opacity="0.28"/>
     </linearGradient>
 
-    <linearGradient id="title-grad" x1="306" y1="100" x2="780" y2="168" gradientUnits="userSpaceOnUse">
+    <!-- Brushed Titanium Wordmark Gradient -->
+    <linearGradient id="title-grad" x1="304" y1="92" x2="820" y2="168" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#ffffff"/>
-      <stop offset="58%" stop-color="#e0e7ff"/>
-      <stop offset="100%" stop-color="#67e8f9"/>
+      <stop offset="48%" stop-color="#e4e4ec"/>
+      <stop offset="82%" stop-color="#b4b4c0"/>
+      <stop offset="100%" stop-color="#e8e8f0"/>
     </linearGradient>
 
-    <linearGradient id="orbit-line" x1="760" y1="30" x2="1180" y2="320" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8b5cf6" stop-opacity="0.38"/>
-      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.45"/>
+    <!-- Architectural Tension Lines (Right Geometric Motif) -->
+    <linearGradient id="arch-line" x1="880" y1="24" x2="1172" y2="336" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#a1a1aa" stop-opacity="0.09"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="arch-wire-v" x1="0" y1="40" x2="0" y2="320" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="70%" stop-color="#d4d4dc" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
     </linearGradient>
 
-    <!-- Official Lessgravity Logo Gradients -->
+    <!-- Official Tensegrity-L Emblem Gradients -->
     <linearGradient id="lg-bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#191b31"/>
-      <stop offset="52%" stop-color="#101222"/>
-      <stop offset="100%" stop-color="#090a13"/>
+      <stop offset="0%" stop-color="#27272e"/>
+      <stop offset="48%" stop-color="#141418"/>
+      <stop offset="100%" stop-color="#060608"/>
     </linearGradient>
-    <radialGradient id="lg-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(342 158) rotate(135) scale(310)">
-      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.32"/>
-      <stop offset="48%" stop-color="#8b5cf6" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#090a13" stop-opacity="0"/>
+    <radialGradient id="lg-light" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(256 64) rotate(90) scale(360 400)">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="55%" stop-color="#ffffff" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="lg-border" x1="12" y1="12" x2="500" y2="500" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.82"/>
-      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.58"/>
-      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0.82"/>
+    <linearGradient id="lg-border" x1="64" y1="0" x2="448" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.50"/>
+      <stop offset="45%" stop-color="#8c8c98" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.30"/>
     </linearGradient>
-    <linearGradient id="lg-arc" x1="138" y1="354" x2="358" y2="154" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8b5cf6"/>
-      <stop offset="55%" stop-color="#6366f1"/>
-      <stop offset="100%" stop-color="#22d3ee"/>
+    <linearGradient id="lg-metal" x1="112" y1="96" x2="396" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="32%" stop-color="#d8d8e0"/>
+      <stop offset="68%" stop-color="#9e9ea9"/>
+      <stop offset="100%" stop-color="#e4e4ec"/>
     </linearGradient>
-    <linearGradient id="lg-base" x1="164" y1="364" x2="372" y2="364" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#f4f4f5"/>
-      <stop offset="100%" stop-color="#c4b5fd"/>
+    <linearGradient id="lg-metal-hi" x1="112" y1="96" x2="396" y2="260" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f6f6fa"/>
+      <stop offset="50%" stop-color="#cfd0d9"/>
+      <stop offset="100%" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="lg-wire" x1="0" y1="120" x2="0" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f4f4f8" stop-opacity="0.95"/>
+      <stop offset="50%" stop-color="#9a9aa6" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#ececf4" stop-opacity="0.92"/>
     </linearGradient>
 
-    <filter id="cyan-glow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="14" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <!-- Machined Pill Fill -->
+    <linearGradient id="pill-bg" x1="0" y1="0" x2="0" y2="34" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222228"/>
+      <stop offset="100%" stop-color="#111115"/>
+    </linearGradient>
+
+    <filter id="emblem-shadow" x="40" y="64" width="260" height="260" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#000000" flood-opacity="0.82"/>
     </filter>
 
-    <filter id="soft-dot" x="-100%" y="-100%" width="300%" height="300%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
-      <feMerge>
-        <feMergeNode in="blur"/>
-        <feMergeNode in="SourceGraphic"/>
-      </feMerge>
+    <filter id="lg-metal-shadow" x="76" y="72" width="360" height="378" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="10" stdDeviation="10" flood-color="#000000" flood-opacity="0.65"/>
     </filter>
 
     <clipPath id="card-clip">
@@ -83,91 +102,108 @@
     </clipPath>
   </defs>
 
-  <!-- Main Cosmic Canvas -->
+  <!-- Main Monolith Obsidian Canvas -->
   <g clip-path="url(#card-clip)">
     <rect x="2" y="2" width="1196" height="356" rx="24" fill="url(#bg)"/>
-    <rect x="2" y="2" width="1196" height="356" rx="24" fill="url(#aura-cyan)"/>
-    <rect x="2" y="2" width="1196" height="356" rx="24" fill="url(#aura-violet)"/>
+    <rect x="2" y="2" width="1196" height="356" rx="24" fill="url(#top-sheen)"/>
+    <rect x="2" y="2" width="1196" height="356" rx="24" fill="url(#right-depth)"/>
 
-    <!-- Subtle Technical Starfield / Grid Dots -->
-    <g fill="#ffffff" fill-opacity="0.16">
-      <circle cx="940" cy="48" r="1.4"/>
-      <circle cx="1012" cy="86" r="1.2"/>
-      <circle cx="1096" cy="54" r="1.6"/>
-      <circle cx="1142" cy="130" r="1.2"/>
-      <circle cx="1068" cy="212" r="1.5"/>
-      <circle cx="1136" cy="284" r="1.4"/>
-      <circle cx="980" cy="306" r="1.2"/>
-      <circle cx="888" cy="64" r="1.1"/>
-      <circle cx="48" cy="62" r="1.3"/>
-      <circle cx="92" cy="312" r="1.2"/>
-      <circle cx="268" cy="44" r="1.1"/>
-    </g>
+    <!-- Subtle Top Inner Specular Hairline -->
+    <rect x="26" y="3" width="1148" height="1" fill="#ffffff" fill-opacity="0.16"/>
 
-    <!-- Orbital Geometry Accent on Right -->
+    <!-- Minimalist Architectural Tensegrity Geometry on Right -->
     <g opacity="0.9">
-      <ellipse cx="1070" cy="180" rx="230" ry="125" transform="rotate(-18 1070 180)" stroke="url(#orbit-line)" stroke-width="1.4" stroke-dasharray="6 9"/>
-      <ellipse cx="1085" cy="180" rx="150" ry="82" transform="rotate(-18 1085 180)" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1.2"/>
-      <circle cx="972" cy="96" r="5" fill="#22d3ee" filter="url(#soft-dot)"/>
-      <circle cx="1132" cy="264" r="4" fill="#a78bfa" filter="url(#soft-dot)"/>
-      <circle cx="1028" cy="238" r="3.2" fill="#34d399" filter="url(#soft-dot)"/>
+      <!-- Precision structural rings -->
+      <circle cx="1078" cy="180" r="158" stroke="url(#arch-line)" stroke-width="1.2"/>
+      <circle cx="1078" cy="180" r="106" stroke="#ffffff" stroke-opacity="0.065" stroke-width="1" stroke-dasharray="5 9"/>
+      <!-- Tension struts & wires -->
+      <rect x="972" y="42" width="1.2" height="276" fill="url(#arch-wire-v)"/>
+      <rect x="1078" y="22" width="1.2" height="316" fill="url(#arch-wire-v)"/>
+      <rect x="1152" y="64" width="1.2" height="232" fill="url(#arch-wire-v)"/>
+      <path d="M936 248 L1176 92" stroke="#ffffff" stroke-opacity="0.11" stroke-width="1.2"/>
+      <path d="M960 112 L1174 264" stroke="#ffffff" stroke-opacity="0.08" stroke-width="1"/>
+      <!-- Anchored Titanium Pins -->
+      <circle cx="972.6" cy="224" r="3.2" fill="#e4e4ec" fill-opacity="0.82"/>
+      <circle cx="1078.6" cy="155" r="3.6" fill="#ffffff" fill-opacity="0.9"/>
+      <circle cx="1152.6" cy="107" r="2.8" fill="#a1a1aa" fill-opacity="0.8"/>
+      <circle cx="1078.6" cy="286" r="2.6" fill="#d4d4dc" fill-opacity="0.65"/>
     </g>
 
-    <!-- Official Lessgravity Emblem (Left) -->
-    <g transform="translate(66, 82) scale(0.3828)">
-      <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#lg-bg)"/>
-      <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#lg-glow)"/>
-      <rect x="6" y="6" width="500" height="500" rx="110" stroke="url(#lg-border)" stroke-width="10"/>
-      <circle cx="256" cy="256" r="168" stroke="#ffffff" stroke-opacity="0.08" stroke-width="2.5" stroke-dasharray="7 11"/>
-      <path d="M142 344 C142 230 222 154 350 154" stroke="url(#lg-arc)" stroke-width="36" stroke-linecap="round"/>
-      <path d="M164 364 H364" stroke="url(#lg-base)" stroke-width="32" stroke-linecap="round"/>
-      <circle cx="350" cy="154" r="44" fill="#22d3ee" filter="url(#cyan-glow)"/>
-      <circle cx="337" cy="141" r="14" fill="#cffafe" fill-opacity="0.82"/>
-      <circle cx="172" cy="192" r="24" fill="#a78bfa"/>
-      <circle cx="165" cy="185" r="7.5" fill="#ede9fe" fill-opacity="0.86"/>
+    <!-- Official Lessgravity Tensegrity-L Emblem (Left) -->
+    <g filter="url(#emblem-shadow)">
+      <g transform="translate(66, 82) scale(0.3828)">
+        <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#lg-bg)"/>
+        <rect x="0" y="0" width="512" height="512" rx="116" fill="url(#lg-light)"/>
+        <rect x="7" y="7" width="498" height="498" rx="109" stroke="url(#lg-border)" stroke-width="10"/>
+
+        <!-- 3 Taut Titanium Tensegrity Wires -->
+        <rect x="134" y="224" width="7" height="82" rx="3.5" fill="url(#lg-wire)"/>
+        <rect x="255" y="242" width="7" height="64" rx="3.5" fill="url(#lg-wire)"/>
+        <rect x="364" y="122" width="7" height="240" rx="3.5" fill="url(#lg-wire)"/>
+
+        <!-- Brushed-Titanium Tensegrity Wing L -->
+        <g filter="url(#lg-metal-shadow)">
+          <path
+            d="M112 300 H164 V356 H190 L236 226 H274 V248 H252 L214 356 H394 V408 H112 Z"
+            fill="url(#lg-metal)"
+            stroke="#ffffff"
+            stroke-opacity="0.32"
+            stroke-width="2.5"
+            stroke-linejoin="miter"
+          />
+          <path
+            d="M112 184 C202 184 280 144 334 94 H394 C378 118 362 138 346 154 L290 322 H244 V300 H272 L310 184 C252 216 186 232 112 232 Z"
+            fill="url(#lg-metal-hi)"
+            stroke="#ffffff"
+            stroke-opacity="0.42"
+            stroke-width="2.5"
+            stroke-linejoin="miter"
+          />
+        </g>
+      </g>
     </g>
 
     <!-- Eyebrow Pill -->
     <g transform="translate(306, 62)">
-      <rect x="0" y="0" width="298" height="28" rx="14" fill="#1e1b4b" fill-opacity="0.58" stroke="#8b5cf6" stroke-opacity="0.38" stroke-width="1"/>
-      <circle cx="16" cy="14" r="4" fill="#22d3ee" filter="url(#soft-dot)"/>
-      <text x="29" y="18.5" fill="#c7d2fe" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">SELF-HOSTED AI INFRASTRUCTURE</text>
+      <rect x="0" y="0" width="308" height="28" rx="14" fill="#18181d" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+      <circle cx="16" cy="14" r="3.5" fill="#e4e4ec"/>
+      <text x="29" y="18.2" fill="#d4d4dc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.8">SELF-HOSTED AI INFRASTRUCTURE</text>
     </g>
 
     <!-- Hero Title -->
     <text x="304" y="156" fill="url(#title-grad)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="-1.6">LESSGRAVITY</text>
 
     <!-- Tagline -->
-    <text x="306" y="196" fill="#e2e8f0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2">Zero Gravity. Unlimited AI Control.</text>
+    <text x="306" y="196" fill="#ececf2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="-0.2">Zero Gravity. Unlimited AI Control.</text>
 
     <!-- Subtitle -->
-    <text x="306" y="227" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Cross-AI Agent Shell · Autonomous Gateway 24/7 · Plugin Platform v2 · Anti-Block Router</text>
+    <text x="306" y="227" fill="#8e8e9c" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="400">Cross-AI Agent Shell · Autonomous Gateway 24/7 · Multi-Harness Platform · Anti-Block Router</text>
 
-    <!-- Capability Glass Pills -->
-    <g transform="translate(306, 256)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+    <!-- Sculpted Monolith Capability Pills -->
+    <g transform="translate(306, 258)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
       <g>
-        <rect x="0" y="0" width="144" height="34" rx="11" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-        <circle cx="16" cy="17" r="4" fill="#a78bfa"/>
-        <text x="29" y="21.5" fill="#e4e4e7">Desktop &amp; Web</text>
+        <rect x="0" y="0" width="146" height="34" rx="10" fill="url(#pill-bg)" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"/>
+        <circle cx="16" cy="17" r="3.2" fill="#e4e4ec"/>
+        <text x="29" y="21.5" fill="#e4e4ec">Desktop &amp; Web</text>
       </g>
-      <g transform="translate(156, 0)">
-        <rect x="0" y="0" width="158" height="34" rx="11" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-        <circle cx="16" cy="17" r="4" fill="#34d399"/>
-        <text x="29" y="21.5" fill="#e4e4e7">PostgreSQL 24/7</text>
+      <g transform="translate(158, 0)">
+        <rect x="0" y="0" width="160" height="34" rx="10" fill="url(#pill-bg)" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"/>
+        <circle cx="16" cy="17" r="3.2" fill="#c4c4d0"/>
+        <text x="29" y="21.5" fill="#e4e4ec">PostgreSQL 24/7</text>
       </g>
-      <g transform="translate(326, 0)">
-        <rect x="0" y="0" width="166" height="34" rx="11" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-        <circle cx="16" cy="17" r="4" fill="#22d3ee"/>
-        <text x="29" y="21.5" fill="#e4e4e7">Plugin Platform v2</text>
+      <g transform="translate(330, 0)">
+        <rect x="0" y="0" width="166" height="34" rx="10" fill="url(#pill-bg)" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"/>
+        <circle cx="16" cy="17" r="3.2" fill="#e4e4ec"/>
+        <text x="29" y="21.5" fill="#e4e4ec">Harnesses &amp; MCP</text>
       </g>
-      <g transform="translate(504, 0)">
-        <rect x="0" y="0" width="158" height="34" rx="11" fill="#ffffff" fill-opacity="0.045" stroke="#ffffff" stroke-opacity="0.12" stroke-width="1"/>
-        <circle cx="16" cy="17" r="4" fill="#fbbf24"/>
-        <text x="29" y="21.5" fill="#e4e4e7">sing-box Routing</text>
+      <g transform="translate(508, 0)">
+        <rect x="0" y="0" width="158" height="34" rx="10" fill="url(#pill-bg)" stroke="#ffffff" stroke-opacity="0.13" stroke-width="1"/>
+        <circle cx="16" cy="17" r="3.2" fill="#a1a1aa"/>
+        <text x="29" y="21.5" fill="#e4e4ec">sing-box Routing</text>
       </g>
     </g>
   </g>
 
-  <!-- Crisp Outer Gradient Border -->
+  <!-- Crisp Machined Outer Border -->
   <rect x="2" y="2" width="1196" height="356" rx="24" stroke="url(#frame-stroke)" stroke-width="1.5"/>
 </svg>
