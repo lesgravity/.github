@@ -8,8 +8,9 @@
 
 [![Desktop Release](https://img.shields.io/github/v/release/lesgravity/Lessgravity?label=Desktop%20%2F%20Web&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=electron&logoColor=white)](https://github.com/lesgravity/Lessgravity/releases)
 [![Engine Release](https://img.shields.io/github/v/release/lesgravity/lessgravity-engine?label=Engine%20Docker&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=docker&logoColor=white)](https://github.com/lesgravity/lessgravity-engine/releases)
-[![Antigravity Fix](https://img.shields.io/github/v/release/lesgravity/lessgravity-antigravity-fix?label=Antigravity%20Fix&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/lesgravity/lessgravity-antigravity-fix/releases)
+[![Antigravity Fix](https://img.shields.io/github/v/release/lesgravity/antigravity-fix?label=Antigravity%20Fix&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://github.com/lesgravity/antigravity-fix/releases)
 [![Harness Plugin](https://img.shields.io/badge/Harness%20Plugin-4%20CLIs-27272e?labelColor=0e0e12&style=for-the-badge)](https://github.com/lesgravity/lessgravity-harness-plugin)
+[![Telegram Bot](https://img.shields.io/github/v/release/lesgravity/lessgravity-tg-bot?label=Telegram%20Bot&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=telegram&logoColor=white)](https://github.com/lesgravity/lessgravity-tg-bot)
 [![Multi-Arch](https://img.shields.io/badge/Arch-amd64%20%C2%B7%20arm64-27272e?labelColor=0e0e12&style=for-the-badge)](https://github.com/lesgravity/lessgravity-engine/pkgs/container/lessgravity-engine)
 [![License: MIT](https://img.shields.io/badge/License-MIT-27272e?labelColor=0e0e12&style=for-the-badge)](https://github.com/lesgravity/Lessgravity/blob/main/LICENSE)
 
@@ -40,6 +41,8 @@
         <li><strong>Агентское рабочее пространство</strong> — субагенты с выбором модели и общими чатами, очередь <em>Pull Messages</em>, мульти-терминалы, предпросмотр и Drag-and-Drop из песочницы.</li>
         <li><strong>Мультивалютная аналитика и локальные LLM</strong> — живые квоты (5ч + неделя), балансы, расходы 24ч / 14д и автопоиск Ollama / LM Studio / llama.cpp на сервере и ПК.</li>
         <li><strong>Плагины и харнессы</strong> — нативные плагины для Vanilla и каждого харнесса, автоподгрузка иконок, теги, сортировка GitHub и редактор настроек.</li>
+        <li><strong>Несколько ПК и мобильный веб</strong> — PC Bridge подключает любое число компьютеров к одному аккаунту (агент сам выбирает нужный), настройки хранятся на сервере и одинаковы в приложении и в браузере, веб-интерфейс адаптирован под телефоны.</li>
+        <li><strong>Импорт сессий</strong> — перенос чатов, шагов и файлов из Claude Code, Codex, OpenCode, Gemini CLI, Antigravity, Copilot (VS Code) и Z-Code.</li>
       </ul>
       <p>
         <a href="https://github.com/lesgravity/Lessgravity/releases/latest"><strong>Скачать Desktop-релиз →</strong></a>
@@ -75,21 +78,35 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lesgravity/lessgravity-antigravity-fix">lessgravity-antigravity-fix — Official Google Antigravity Bridge</a></h3>
+      <h3><a href="https://github.com/lesgravity/antigravity-fix">antigravity-fix — обязательный плагин для Google Antigravity</a></h3>
       <p>
-        <a href="https://github.com/lesgravity/lessgravity-antigravity-fix/releases"><img src="https://img.shields.io/github/v/release/lesgravity/lessgravity-antigravity-fix?labelColor=0e0e12&color=27272e&label=plugin" alt="Plugin release"/></a>
+        <a href="https://github.com/lesgravity/antigravity-fix/releases"><img src="https://img.shields.io/github/v/release/lesgravity/antigravity-fix?labelColor=0e0e12&color=27272e&label=plugin" alt="Plugin release"/></a>
         <img src="https://img.shields.io/badge/dependencies-0-27272e?labelColor=0e0e12" alt="Zero dependencies"/>
-        <img src="https://img.shields.io/badge/mode-fail--closed-27272e?labelColor=0e0e12" alt="Fail-closed"/>
+        <img src="https://img.shields.io/badge/install-automatic-27272e?labelColor=0e0e12" alt="Installed automatically"/>
       </p>
       <p>
-        Прослойка-эталон для работы с <strong>Google Antigravity</strong> без форка и без единой правки оригинального расширения:
-        pure-Node загрузчик официального VSIX <code>google.google-antigravity</code>, прямой JS re-export <code>activate()</code>/<code>deactivate()</code>,
-        нативный ConnectRPC-мост в <code>agy --hub</code>, динамический резолв моделей, изолированный <code>HOME</code> на каждый аккаунт и оффлайн-откат версий.
+        Прогоняет все запросы, вход и квоты Antigravity через <strong>официальный клиент <code>agy</code></strong> — как в оригинальном Antigravity, без форка и правок расширения.
+        Нужен, чтобы аккаунты не попадали под блокировку, а регион и обновления Google не ломали работу: загрузчик официального VSIX, ConnectRPC-мост в <code>agy --hub</code>, изолированный <code>HOME</code> на аккаунт, оффлайн-откат версий.
       </p>
       <p>
-        <strong>Установка:</strong> <code>Плагины и Харнессы → Vanilla → Установить плагин</code>
+        <strong>Ставится автоматически</strong> при первом запуске движка. Отключение или удаление запрашивает подтверждение: без плагина работа с Antigravity небезопасна.
       </p>
     </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/lesgravity/lessgravity-tg-bot">lessgravity-tg-bot — Telegram-бот для сервера</a></h3>
+      <p>
+        <a href="https://github.com/lesgravity/lessgravity-tg-bot/releases"><img src="https://img.shields.io/github/v/release/lesgravity/lessgravity-tg-bot?labelColor=0e0e12&color=27272e&label=plugin" alt="Plugin release"/></a>
+        <img src="https://img.shields.io/badge/runtime-server%2024%2F7-27272e?labelColor=0e0e12" alt="Server 24/7"/>
+      </p>
+      <p>
+        Серверный плагин 24/7: вход по API-токену, управление AI-сессиями из Telegram, подтверждения действий PC Bridge, живой статус-дашборд и настраиваемые уведомления о квотах аккаунтов.
+      </p>
+      <p>
+        <strong>Установка:</strong> <code>Плагины → Установить плагин</code> → <code>https://github.com/lesgravity/lessgravity-tg-bot</code>
+      </p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/lesgravity/lessgravity-harness-plugin">lessgravity-harness-plugin — Multi-Harness Integration</a></h3>
       <p>
@@ -101,6 +118,19 @@
       </p>
       <p>
         <strong>Автоподключение:</strong> встроено в <code>lessgravity-engine</code> для каждого харнесса.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/lesgravity/lessgravity-plugin-skills">lessgravity-plugin-skills — скиллы для создания плагинов</a></h3>
+      <p>
+        <img src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-27272e?labelColor=0e0e12" alt="Agent Skills"/>
+        <img src="https://img.shields.io/badge/for-plugin%20authors-27272e?labelColor=0e0e12" alt="For plugin authors"/>
+      </p>
+      <p>
+        Набор Agent Skills, который учит вашего ИИ-ассистента писать плагины Lessgravity: манифест <code>lessgravity-plugin.json</code>, скиллы и правила, MCP, хуки, серверные сервисы, настройки, тесты и публикация.
+      </p>
+      <p>
+        <strong>Использование:</strong> подключите репозиторий как плагин Lessgravity или скопируйте папку <code>skills/</code> в свой харнесс.
       </p>
     </td>
   </tr>
@@ -206,7 +236,7 @@ docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 
 ### 3. Подключите плагины и харнессы
 
-Откройте **Плагины и Харнессы** в приложении, чтобы установить нативные плагины Lessgravity (например, `https://github.com/lesgravity/lessgravity-antigravity-fix`) или подключить **Claude Code / Codex / OpenCode / Gemini CLI**.
+Обязательный плагин [`antigravity-fix`](https://github.com/lesgravity/antigravity-fix) движок устанавливает сам. Остальные плагины (например, [`lessgravity-tg-bot`](https://github.com/lesgravity/lessgravity-tg-bot)) ставятся в разделе **Плагины и Харнессы** по ссылке на репозиторий; там же подключаются **Claude Code / Codex / OpenCode / Gemini CLI**.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
@@ -225,7 +255,7 @@ docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 
 <div align="center">
 
-**[Desktop & Web](https://github.com/lesgravity/Lessgravity)** · **[Engine Server](https://github.com/lesgravity/lessgravity-engine)** · **[Antigravity Fix](https://github.com/lesgravity/lessgravity-antigravity-fix)** · **[Harness Plugin](https://github.com/lesgravity/lessgravity-harness-plugin)** · **[Docker Packages](https://github.com/orgs/lesgravity/packages)** · **[Contributing](https://github.com/lesgravity/.github/blob/main/CONTRIBUTING.md)** · **[Security Policy](https://github.com/lesgravity/.github/blob/main/SECURITY.md)**
+**[Desktop & Web](https://github.com/lesgravity/Lessgravity)** · **[Engine Server](https://github.com/lesgravity/lessgravity-engine)** · **[Antigravity Fix](https://github.com/lesgravity/antigravity-fix)** · **[Telegram Bot](https://github.com/lesgravity/lessgravity-tg-bot)** · **[Harness Plugin](https://github.com/lesgravity/lessgravity-harness-plugin)** · **[Plugin Skills](https://github.com/lesgravity/lessgravity-plugin-skills)** · **[Docker Packages](https://github.com/orgs/lesgravity/packages)** · **[Contributing](https://github.com/lesgravity/.github/blob/main/CONTRIBUTING.md)** · **[Security Policy](https://github.com/lesgravity/.github/blob/main/SECURITY.md)**
 
 <sub>Built with precision by <strong>Lessgravity</strong> · Open-Source under MIT License</sub>
 
