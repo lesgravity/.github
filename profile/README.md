@@ -4,7 +4,10 @@
   <img src="./assets/hero-banner.svg" alt="Lessgravity — Zero Gravity. Unlimited AI Control." width="100%" />
 </a>
 
-<br/>
+<p align="center">
+  <a href="https://github.com/lesgravity"><img src="https://img.shields.io/badge/Language-English-7C3AED?style=for-the-badge" alt="English" /></a>
+  <a href="https://github.com/lesgravity/.github/blob/main/profile/README.ru.md"><img src="https://img.shields.io/badge/Язык-Русский-1F2937?style=for-the-badge" alt="Русский" /></a>
+</p>
 
 [![Desktop Release](https://img.shields.io/github/v/release/lesgravity/Lessgravity?label=Desktop%20%2F%20Web&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=electron&logoColor=white)](https://github.com/lesgravity/Lessgravity/releases)
 [![Engine Release](https://img.shields.io/github/v/release/lesgravity/lessgravity-engine?label=Engine%20Docker&labelColor=0e0e12&color=27272e&style=for-the-badge&logo=docker&logoColor=white)](https://github.com/lesgravity/lessgravity-engine/releases)
@@ -16,7 +19,7 @@
 
 <br/>
 
-> **Единый автономный центр управления всеми AI-моделями, локальными LLM, аккаунтами, харнессами и плагинами — на вашем сервере, 24/7, без лимитов экосистем и сетевых границ.**
+> **A unified, self-hosted control plane for all your AI models, local LLMs, accounts, harnesses, and plugins — running 24/7 on your own server, without ecosystem lock-in or network borders.**
 
 </div>
 
@@ -24,7 +27,7 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Главные репозитории
+## Core Repositories
 
 <table>
   <tr>
@@ -35,17 +38,17 @@
         <img src="https://img.shields.io/badge/Electron%2035-React%2019-27272e?labelColor=0e0e12" alt="Electron + React"/>
         <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-Web-27272e?labelColor=0e0e12" alt="Cross-platform"/>
       </p>
-      <p>Флагманский кросс-AI клиент и панель управления движком в фирменном строгом стиле <strong>Monolith Obsidian</strong>.</p>
+      <p>Flagship cross-AI client and engine control plane in the signature <strong>Monolith Obsidian</strong> aesthetic.</p>
       <ul>
-        <li><strong>Платформа харнессов в чате</strong> — встроенный <strong>Vanilla</strong> + подключаемые <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (в песочнице или на ПК) через единый роутинг движка.</li>
-        <li><strong>Агентское рабочее пространство</strong> — субагенты с выбором модели и общими чатами, очередь <em>Pull Messages</em>, мульти-терминалы, предпросмотр и Drag-and-Drop из песочницы.</li>
-        <li><strong>Мультивалютная аналитика и локальные LLM</strong> — живые квоты (5ч + неделя), балансы, расходы 24ч / 14д и автопоиск Ollama / LM Studio / llama.cpp на сервере и ПК.</li>
-        <li><strong>Плагины и харнессы</strong> — нативные плагины для Vanilla и каждого харнесса, автоподгрузка иконок, теги, сортировка GitHub и редактор настроек.</li>
-        <li><strong>Несколько ПК и мобильный веб</strong> — PC Bridge подключает любое число компьютеров к одному аккаунту (агент сам выбирает нужный), настройки хранятся на сервере и одинаковы в приложении и в браузере, веб-интерфейс адаптирован под телефоны.</li>
-        <li><strong>Импорт сессий</strong> — перенос чатов, шагов и файлов из Claude Code, Codex, OpenCode, Gemini CLI, Antigravity, Copilot (VS Code) и Z-Code.</li>
+        <li><strong>In-chat harness platform</strong> — built-in <strong>Vanilla</strong> engine + pluggable <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (in sandbox or on PC) through unified engine routing.</li>
+        <li><strong>Agent workspace</strong> — subagents with per-agent model selection and peer chat collaboration, <em>Pull Messages</em> queue, multi-terminals, inline previews, and OS drag-and-drop from sandboxes.</li>
+        <li><strong>Multi-currency analytics &amp; local LLMs</strong> — live quotas (5h + weekly), balances, 24h / 14d spend, and auto-discovery of Ollama / LM Studio / llama.cpp on both server and PC.</li>
+        <li><strong>Plugins &amp; harnesses</strong> — native plugins for Vanilla and each harness, automatic GitHub icon fetching, tags, search sorting, and a built-in settings editor.</li>
+        <li><strong>Multi-PC &amp; mobile web</strong> — PC Bridge connects any number of computers to one account (the agent picks the right target automatically), personal settings sync via the server across Desktop and Web, and the Web UI is mobile-ready.</li>
+        <li><strong>Session import</strong> — migrate chats, execution steps, and files from Claude Code, Codex, OpenCode, Gemini CLI, Antigravity, Copilot (VS Code), and Z-Code.</li>
       </ul>
       <p>
-        <a href="https://github.com/lesgravity/Lessgravity/releases/latest"><strong>Скачать Desktop-релиз →</strong></a>
+        <a href="https://github.com/lesgravity/Lessgravity/releases/latest"><strong>Download Desktop Release →</strong></a>
       </p>
     </td>
     <td width="50%" valign="top">
@@ -55,15 +58,15 @@
         <img src="https://img.shields.io/badge/Node.js%2022-Fastify-27272e?labelColor=0e0e12" alt="Node + Fastify"/>
         <img src="https://img.shields.io/badge/PostgreSQL-bwrap%20%C2%B7%20sing--box-27272e?labelColor=0e0e12" alt="PostgreSQL + bwrap + sing-box"/>
       </p>
-      <p>Автономный self-hosted сервер 24/7 в одном Docker-образе со встроенным Web UI.</p>
+      <p>Autonomous 24/7 self-hosted server in a single Docker image with an embedded Web UI.</p>
       <ul>
-        <li><strong>Единый мультипротокольный AI-шлюз</strong> — <code>/v1/messages</code>, <code>/v1/responses</code>, <code>/v1/chat/completions</code>, <code>/v1beta</code> с авторотацией аккаунтов, failover, граф-оркестраторами и эфемерными <code>lg_gw_*</code> токенами.</li>
-        <li><strong>Прокси-роутер <code>sing-box</code> / <code>xray</code></strong> — HTTP, SOCKS5, VLESS Reality (<code>finalmask</code>), SS, Trojan, Hysteria2, строгая изоляция «1 IP на провайдера» и DoH.</li>
-        <li><strong>Изоляция песочницы <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, сброс capabilities, защита симлинков и командно-индексированные терминалы.</li>
-        <li><strong>Multi-user RBAC &amp; автономный Self-Updater</strong> — роли, персональные ключи, AES-256-GCM vault в PostgreSQL и автообновление с откатом.</li>
+        <li><strong>Unified multi-protocol AI gateway</strong> — <code>/v1/messages</code>, <code>/v1/responses</code>, <code>/v1/chat/completions</code>, and <code>/v1beta</code> with account rotation, failover, graph orchestrators, and ephemeral <code>lg_gw_*</code> tokens.</li>
+        <li><strong>Proxy router <code>sing-box</code> / <code>xray</code></strong> — HTTP, SOCKS5, VLESS Reality (<code>finalmask</code>), SS, Trojan, Hysteria2, strict "1 IP per provider" isolation, and DoH.</li>
+        <li><strong>Strict sandbox isolation <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, capability dropping, symlink guards, and command-indexed terminals.</li>
+        <li><strong>Multi-user RBAC &amp; autonomous Self-Updater</strong> — roles, personal API keys, AES-256-GCM vault in PostgreSQL, and self-updates with automatic rollback.</li>
       </ul>
       <p>
-        <a href="https://github.com/lesgravity/lessgravity-engine/pkgs/container/lessgravity-engine"><strong>Образ Docker (GHCR) →</strong></a>
+        <a href="https://github.com/lesgravity/lessgravity-engine/pkgs/container/lessgravity-engine"><strong>Docker Image (GHCR) →</strong></a>
       </p>
     </td>
   </tr>
@@ -73,36 +76,36 @@
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Официальные плагины и платформы расширений
+## Official Plugins & Extension Platforms
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lesgravity/antigravity-fix">antigravity-fix — обязательный плагин для Google Antigravity</a></h3>
+      <h3><a href="https://github.com/lesgravity/antigravity-fix">antigravity-fix — Required Plugin for Google Antigravity</a></h3>
       <p>
         <a href="https://github.com/lesgravity/antigravity-fix/releases"><img src="https://img.shields.io/github/v/release/lesgravity/antigravity-fix?labelColor=0e0e12&color=27272e&label=plugin" alt="Plugin release"/></a>
         <img src="https://img.shields.io/badge/dependencies-0-27272e?labelColor=0e0e12" alt="Zero dependencies"/>
         <img src="https://img.shields.io/badge/install-automatic-27272e?labelColor=0e0e12" alt="Installed automatically"/>
       </p>
       <p>
-        Прогоняет все запросы, вход и квоты Antigravity через <strong>официальный клиент <code>agy</code></strong> — как в оригинальном Antigravity, без форка и правок расширения.
-        Нужен, чтобы аккаунты не попадали под блокировку, а регион и обновления Google не ломали работу: загрузчик официального VSIX, ConnectRPC-мост в <code>agy --hub</code>, изолированный <code>HOME</code> на аккаунт, оффлайн-откат версий.
+        Routes all Antigravity requests, sign-ins, and quota checks through the <strong>official <code>agy</code> client</strong> — matching the original Antigravity with zero forks or patches.
+        Protects accounts from bans, handles regional restrictions, and survives upstream Google updates via an official VSIX loader, a ConnectRPC bridge to <code>agy --hub</code>, per-account isolated <code>HOME</code>, and offline version rollback.
       </p>
       <p>
-        <strong>Ставится автоматически</strong> при первом запуске движка. Отключение или удаление запрашивает подтверждение: без плагина работа с Antigravity небезопасна.
+        <strong>Installed automatically</strong> on first Engine startup. Disabling or removing it requires confirmation: using Antigravity without it is unsafe.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lesgravity/lessgravity-tg-bot">lessgravity-tg-bot — Telegram-бот для сервера</a></h3>
+      <h3><a href="https://github.com/lesgravity/lessgravity-tg-bot">lessgravity-tg-bot — Server Telegram Bot</a></h3>
       <p>
         <a href="https://github.com/lesgravity/lessgravity-tg-bot/releases"><img src="https://img.shields.io/github/v/release/lesgravity/lessgravity-tg-bot?labelColor=0e0e12&color=27272e&label=plugin" alt="Plugin release"/></a>
         <img src="https://img.shields.io/badge/runtime-server%2024%2F7-27272e?labelColor=0e0e12" alt="Server 24/7"/>
       </p>
       <p>
-        Серверный плагин 24/7: вход по API-токену, управление AI-сессиями из Telegram, подтверждения действий PC Bridge, живой статус-дашборд и настраиваемые уведомления о квотах аккаунтов.
+        24/7 server plugin: API-token sign-in, full AI session control from Telegram, interactive PC Bridge approvals, live status dashboard, and customizable account quota alerts.
       </p>
       <p>
-        <strong>Установка:</strong> <code>Плагины → Установить плагин</code> → <code>https://github.com/lesgravity/lessgravity-tg-bot</code>
+        <strong>Install:</strong> <code>Plugins → Install Plugin</code> → <code>https://github.com/lesgravity/lessgravity-tg-bot</code>
       </p>
     </td>
   </tr>
@@ -114,49 +117,49 @@
         <img src="https://img.shields.io/badge/Protocol-MCP%20%2B%20Skills-27272e?labelColor=0e0e12" alt="MCP + Skills"/>
       </p>
       <p>
-        Официальный пакет интеграции для всех 4 сторонних CLI-харнессов: единый MCP-сервер (<code>memory</code>, <code>plan</code>, <code>subagents</code>, <code>ask_user</code>, <code>terminal</code>, <code>pc_bridge</code>), нативные манифесты, скиллы и команды, автоматически подключаемые движком при запуске харнесса.
+        Official integration bundle for all 4 external CLI harnesses: a unified MCP server (<code>memory</code>, <code>plan</code>, <code>subagents</code>, <code>ask_user</code>, <code>terminal</code>, <code>pc_bridge</code>), native manifests, skills, and commands — automatically wired up by the Engine on harness launch.
       </p>
       <p>
-        <strong>Автоподключение:</strong> встроено в <code>lessgravity-engine</code> для каждого харнесса.
+        <strong>Auto-wired:</strong> built into <code>lessgravity-engine</code> for every supported harness.
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lesgravity/lessgravity-plugin-skills">lessgravity-plugin-skills — скиллы для создания плагинов</a></h3>
+      <h3><a href="https://github.com/lesgravity/lessgravity-plugin-skills">lessgravity-plugin-skills — Plugin Authoring Skills</a></h3>
       <p>
         <img src="https://img.shields.io/badge/Agent%20Skills-SKILL.md-27272e?labelColor=0e0e12" alt="Agent Skills"/>
         <img src="https://img.shields.io/badge/for-plugin%20authors-27272e?labelColor=0e0e12" alt="For plugin authors"/>
       </p>
       <p>
-        Набор Agent Skills, который учит вашего ИИ-ассистента писать плагины Lessgravity: манифест <code>lessgravity-plugin.json</code>, скиллы и правила, MCP, хуки, серверные сервисы, настройки, тесты и публикация.
+        A collection of Agent Skills that teaches your AI assistant how to write Lessgravity plugins: the <code>lessgravity-plugin.json</code> manifest, skills &amp; rules, MCP, hooks, server workers, settings, testing, and publishing.
       </p>
       <p>
-        <strong>Использование:</strong> подключите репозиторий как плагин Lessgravity или скопируйте папку <code>skills/</code> в свой харнесс.
+        <strong>Usage:</strong> install the repository as a Lessgravity plugin or copy <code>skills/</code> into your harness.
       </p>
     </td>
   </tr>
 </table>
 
-### Платформа харнессов и нативных плагинов
+### Harness & Native Plugin Platform
 
-| Уровень | Что даёт разработчикам и пользователям |
+| Layer | What It Provides to Developers & Users |
 | :--- | :--- |
-| **Нативные плагины Lessgravity (`Vanilla`)** | Формат `lessgravity-plugin.json`: 4 среды (`sandbox`, `server`, `desktop`, `cross-platform`), 24/7-сервисы (**Для всех** / **Для себя**), `provider.beforeRequest` middleware, HTTP-маршруты, MCP, скиллы и `settingsSchema`. |
-| **Подключаемые харнессы** | **Claude Code**, **OpenAI Codex**, **OpenCode**, **Gemini CLI** устанавливаются в изолированную среду Engine (или запускаются на ПК), автоматически получают [`lessgravity-harness-plugin`](https://github.com/lesgravity/lessgravity-harness-plugin), а их собственные плагины ставятся нативно. |
-| **Единый роутинг моделей** | Любой харнесс получает доступ к моделям строго через шлюз Engine (`lg_gw_*`, `gateway_only`) — прокси, балансировка аккаунтов, квоты и failover работают одинаково для Vanilla, харнессов и внешних IDE. |
-| **Каталог плагинов GitHub** | Добавьте топик **`lessgravity-plugin`** в свой репозиторий — он автоматически окажется в поиске плагинов Lessgravity с автоподгрузкой иконки и тегов. |
+| **Native Lessgravity Plugins (`Vanilla`)** | `lessgravity-plugin.json` format: 4 runtimes (`sandbox`, `server`, `desktop`, `cross-platform`), 24/7 services (**Global** / **Personal**), `provider.beforeRequest` middleware, HTTP routes, MCP, skills, and `settingsSchema`. |
+| **Pluggable Harnesses** | **Claude Code**, **OpenAI Codex**, **OpenCode**, and **Gemini CLI** install into an isolated Engine environment (or run on your PC), automatically receive [`lessgravity-harness-plugin`](https://github.com/lesgravity/lessgravity-harness-plugin), and support installing their own native plugins. |
+| **Unified Model Routing** | Every harness accesses models strictly through the Engine gateway (`lg_gw_*`, `gateway_only`) — proxies, account load balancing, quotas, and failover behave identically across Vanilla, harnesses, and external IDEs. |
+| **GitHub Plugin Directory** | Add the **`lessgravity-plugin`** topic to your repository and it automatically appears in Lessgravity's plugin search with auto-fetched icons and tags. |
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Архитектура экосистемы
+## Ecosystem Architecture
 
 ```mermaid
 flowchart TB
-    subgraph Clients["Клиенты"]
+    subgraph Clients["Clients"]
         Desktop["Lessgravity Desktop\n(Electron 35 · macOS / Win / Linux)"]
-        Web["Embedded Web UI\n(React 19 · любой браузер)"]
-        API["Внешние IDE и CLI\n(Anthropic / OpenAI / Responses / Gemini)"]
+        Web["Embedded Web UI\n(React 19 · any browser)"]
+        API["External IDEs & CLIs\n(Anthropic / OpenAI / Responses / Gemini)"]
     end
 
     subgraph Engine["Lessgravity Engine (Docker 24/7 · Node 22 + Fastify)"]
@@ -168,7 +171,7 @@ flowchart TB
         DB[("PostgreSQL + Encrypted Vault")]
     end
 
-    subgraph Providers["AI Провайдеры и локальные LLM"]
+    subgraph Providers["AI Providers & Local LLMs"]
         Google["Google Antigravity / Gemini"]
         Claude["Anthropic / Claude"]
         OpenAI["OpenAI / Codex / Copilot"]
@@ -197,7 +200,7 @@ flowchart TB
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Поддерживаемые провайдеры и стандарты
+## Supported Providers & Standards
 
 <div align="center">
 
@@ -218,36 +221,36 @@ flowchart TB
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Запуск за 60 секунд
+## Up and Running in 60 Seconds
 
-### 1. Поднимите Lessgravity Engine в Docker
+### 1. Start Lessgravity Engine in Docker
 
 ```bash
 docker pull ghcr.io/lesgravity/lessgravity-engine:latest
 ```
 
-Подробный `docker-compose.yml` и настройка `.env` — в репозитории [**`lesgravity/lessgravity-engine`**](https://github.com/lesgravity/lessgravity-engine). После старта Web UI доступен сразу по адресу сервера, а Desktop-приложение подключается в один клик.
+See [**`lesgravity/lessgravity-engine`**](https://github.com/lesgravity/lessgravity-engine) for the full `docker-compose.yml` and `.env` guide. Once started, the embedded Web UI is immediately available at your server URL, and the Desktop app connects in one click.
 
-### 2. Скачайте Desktop-приложение
+### 2. Download the Desktop App
 
-Готовые сборки для **macOS (Apple Silicon / Intel)**, **Windows** и **Linux** публикуются автоматически при каждом релизе:
+Prebuilt binaries for **macOS (Apple Silicon / Intel)**, **Windows**, and **Linux** are published automatically on every release:
 
-> **[→ Перейти к релизам Lessgravity Desktop](https://github.com/lesgravity/Lessgravity/releases/latest)**
+> **[→ Go to Lessgravity Desktop Releases](https://github.com/lesgravity/Lessgravity/releases/latest)**
 
-### 3. Подключите плагины и харнессы
+### 3. Add Plugins & Harnesses
 
-Обязательный плагин [`antigravity-fix`](https://github.com/lesgravity/antigravity-fix) движок устанавливает сам. Остальные плагины (например, [`lessgravity-tg-bot`](https://github.com/lesgravity/lessgravity-tg-bot)) ставятся в разделе **Плагины и Харнессы** по ссылке на репозиторий; там же подключаются **Claude Code / Codex / OpenCode / Gemini CLI**.
+The required [`antigravity-fix`](https://github.com/lesgravity/antigravity-fix) plugin is installed automatically by the Engine. Additional plugins (such as [`lessgravity-tg-bot`](https://github.com/lesgravity/lessgravity-tg-bot)) can be installed by repository URL in **Plugins & Harnesses**, where you can also enable **Claude Code / Codex / OpenCode / Gemini CLI**.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
 </p>
 
-## Инженерные принципы
+## Engineering Principles
 
-- **Двузначная совместимость `MAJOR.MINOR`** — клиент и сервер с одинаковым `MAJOR` гарантированно совместимы; обновления доставляются автоматически с защитой от повторных загрузок и автооткатом.
-- **Безопасность по умолчанию** — шифрованный vault в PostgreSQL, изоляция `bwrap` + unique-UID на уровне ядра Linux, scoped `lg_gw_*` токены для харнессов, SSRF-фильтры и fail-closed middleware.
-- **Автономность 24/7** — сессии, квоты, плагины и прокси-маршрутизация живут на сервере; Desktop-приложение можно закрыть в любой момент и вернуться с любого устройства.
-- **Открытый исходный код** — все ключевые компоненты распространяются под лицензией MIT с открытыми автотестами и прозрачным CI/CD.
+- **Two-part `MAJOR.MINOR` compatibility** — any client and server sharing the same `MAJOR` version are guaranteed compatible; updates are delivered automatically with duplicate-download protection and rollback.
+- **Secure by default** — encrypted PostgreSQL vault, Linux kernel `bwrap` + unique-UID isolation, scoped `lg_gw_*` harness tokens, SSRF filters, and fail-closed middleware.
+- **24/7 autonomy** — sessions, quotas, plugins, and proxy routing live on the server; close the Desktop app anytime and resume from any device.
+- **Open source** — all core components are MIT-licensed with open automated tests and transparent CI/CD.
 
 <p align="center">
   <img src="./assets/divider.svg" alt="" width="100%" />
