@@ -19,7 +19,7 @@
 
 <br/>
 
-> **Единый автономный центр управления всеми AI-моделями, локальными LLM, аккаунтами, харнессами и плагинами — на вашем сервере, 24/7, без лимитов экосистем и сетевых границ.**
+> **Единый self-hosted ИИ-харнесс и центр управления всеми моделями, локальными LLM, аккаунтами, CLI-харнессами, MCP-серверами и плагинами — на вашем сервере 24/7, без лимитов экосистем и сетевых границ.**
 
 </div>
 
@@ -32,18 +32,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lesgravity/Lessgravity">Lessgravity — Desktop &amp; Web Shell</a></h3>
+      <h3><a href="https://github.com/lesgravity/Lessgravity">Lessgravity — кросс-ИИ харнесс (Desktop &amp; Web)</a></h3>
       <p>
         <a href="https://github.com/lesgravity/Lessgravity/releases"><img src="https://img.shields.io/github/v/release/lesgravity/Lessgravity?labelColor=0e0e12&color=27272e&label=release" alt="Lessgravity release"/></a>
         <img src="https://img.shields.io/badge/Electron%2035-React%2019-27272e?labelColor=0e0e12" alt="Electron + React"/>
         <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-Web-27272e?labelColor=0e0e12" alt="Cross-platform"/>
       </p>
-      <p>Флагманский кросс-AI клиент и панель управления движком в фирменном строгом стиле <strong>Monolith Obsidian</strong>.</p>
+      <p>Флагманский кросс-ИИ агентский харнесс, клиент и панель управления движком в фирменном строгом стиле <strong>Monolith Obsidian</strong>.</p>
       <ul>
-        <li><strong>Платформа харнессов в чате</strong> — встроенный <strong>Vanilla</strong> + подключаемые <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (в песочнице или на ПК) через единый роутинг движка.</li>
-        <li><strong>Агентское рабочее пространство</strong> — субагенты с выбором модели и общими чатами, очередь <em>Pull Messages</em>, мульти-терминалы, предпросмотр и Drag-and-Drop из песочницы.</li>
-        <li><strong>Мультивалютная аналитика и локальные LLM</strong> — живые квоты (5ч + неделя), балансы, расходы 24ч / 14д и автопоиск Ollama / LM Studio / llama.cpp на сервере и ПК.</li>
-        <li><strong>Плагины и харнессы</strong> — нативные плагины для Vanilla и каждого харнесса, автоподгрузка иконок, теги, сортировка GitHub и редактор настроек.</li>
+        <li><strong>Платформа харнессов в чате</strong> — встроенный агентский харнесс <strong>Vanilla</strong> + подключаемые <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (в песочнице или на ПК) через единый роутинг движка.</li>
+        <li><strong>Агентское рабочее пространство и быстрый поиск</strong> — субагенты с выбором модели, мини-чатами, полнотекстовым поиском/сортировкой и общими чатами, шаблоны промптов, очередь <em>Pull Messages</em>, панель Git, ANSI/SSH мульти-терминалы, предпросмотр, Drag-and-Drop и оконная навигация по большим чатам.</li>
+        <li><strong>Мультивалютная аналитика и локальные LLM</strong> — компактная inline-статистика аккаунтов, живые квоты (5ч + неделя), балансы, расходы 24ч / 14д и автопоиск Ollama / LM Studio / llama.cpp на сервере и ПК.</li>
+        <li><strong>Плагины, MCP и харнессы</strong> — нативные плагины для Vanilla и каждого харнесса, standalone MCP-серверы, автоподгрузка иконок, теги, сортировка GitHub и редактор настроек.</li>
         <li><strong>Несколько ПК и мобильный веб</strong> — PC Bridge подключает любое число компьютеров к одному аккаунту (агент сам выбирает нужный), настройки хранятся на сервере и одинаковы в приложении и в браузере, веб-интерфейс адаптирован под телефоны.</li>
         <li><strong>Импорт сессий</strong> — перенос чатов, шагов и файлов из Claude Code, Codex, OpenCode, Gemini CLI, Antigravity, Copilot (VS Code) и Z-Code.</li>
       </ul>
@@ -62,8 +62,8 @@
       <ul>
         <li><strong>Единый мультипротокольный AI-шлюз</strong> — <code>/v1/messages</code>, <code>/v1/responses</code>, <code>/v1/chat/completions</code>, <code>/v1beta</code> с авторотацией аккаунтов, failover, граф-оркестраторами и эфемерными <code>lg_gw_*</code> токенами.</li>
         <li><strong>Прокси-роутер <code>sing-box</code> / <code>xray</code></strong> — HTTP, SOCKS5, VLESS Reality (<code>finalmask</code>), SS, Trojan, Hysteria2, строгая изоляция «1 IP на провайдера» и DoH.</li>
-        <li><strong>Изоляция песочницы <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, сброс capabilities, защита симлинков и командно-индексированные терминалы.</li>
-        <li><strong>Multi-user RBAC &amp; автономный Self-Updater</strong> — роли, персональные ключи, AES-256-GCM vault в PostgreSQL и автообновление с откатом.</li>
+        <li><strong>Изоляция песочницы <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, сброс capabilities, read-only вложения <code>/lg-temp</code>, защита симлинков и постоянные sandbox/ПК/SSH-терминалы.</li>
+        <li><strong>Multi-user RBAC &amp; автономный Self-Updater</strong> — роли, мульти-токены API со сроком действия и лимитами токенов, standalone MCP-менеджер, AES-256-GCM vault в PostgreSQL и автообновление с откатом.</li>
       </ul>
       <p>
         <a href="https://github.com/lesgravity/lessgravity-engine/pkgs/container/lessgravity-engine"><strong>Образ Docker (GHCR) →</strong></a>
@@ -102,7 +102,7 @@
         <img src="https://img.shields.io/badge/runtime-server%2024%2F7-27272e?labelColor=0e0e12" alt="Server 24/7"/>
       </p>
       <p>
-        Серверный плагин 24/7: вход по API-токену, управление AI-сессиями из Telegram, подтверждения действий PC Bridge, живой статус-дашборд и настраиваемые уведомления о квотах аккаунтов.
+        Серверный плагин 24/7: вход по API-токену, управление AI-сессиями из Telegram, подтверждения PC Bridge, мониторинг неограниченного числа ПК и прокси по странам, живой статус-дашборд и 25 настраиваемых событий уведомлений.
       </p>
       <p>
         <strong>Установка:</strong> <code>Плагины → Установить плагин</code> → <code>https://github.com/lesgravity/lessgravity-tg-bot</code>

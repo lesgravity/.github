@@ -19,7 +19,7 @@
 
 <br/>
 
-> **A unified, self-hosted control plane for all your AI models, local LLMs, accounts, harnesses, and plugins — running 24/7 on your own server, without ecosystem lock-in or network borders.**
+> **A unified, self-hosted AI agent harness and control plane for all your models, local LLMs, accounts, CLI harnesses, MCP servers, and plugins — running 24/7 on your own server, without ecosystem lock-in or network borders.**
 
 </div>
 
@@ -32,18 +32,18 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lesgravity/Lessgravity">Lessgravity — Desktop &amp; Web Shell</a></h3>
+      <h3><a href="https://github.com/lesgravity/Lessgravity">Lessgravity — Cross-AI Agent Harness (Desktop &amp; Web)</a></h3>
       <p>
         <a href="https://github.com/lesgravity/Lessgravity/releases"><img src="https://img.shields.io/github/v/release/lesgravity/Lessgravity?labelColor=0e0e12&color=27272e&label=release" alt="Lessgravity release"/></a>
         <img src="https://img.shields.io/badge/Electron%2035-React%2019-27272e?labelColor=0e0e12" alt="Electron + React"/>
         <img src="https://img.shields.io/badge/macOS%20%C2%B7%20Windows%20%C2%B7%20Linux-Web-27272e?labelColor=0e0e12" alt="Cross-platform"/>
       </p>
-      <p>Flagship cross-AI client and engine control plane in the signature <strong>Monolith Obsidian</strong> aesthetic.</p>
+      <p>Flagship cross-AI agent harness, client, and engine control plane in the signature <strong>Monolith Obsidian</strong> aesthetic.</p>
       <ul>
-        <li><strong>In-chat harness platform</strong> — built-in <strong>Vanilla</strong> engine + pluggable <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (in sandbox or on PC) through unified engine routing.</li>
-        <li><strong>Agent workspace</strong> — subagents with per-agent model selection and peer chat collaboration, <em>Pull Messages</em> queue, multi-terminals, inline previews, and OS drag-and-drop from sandboxes.</li>
-        <li><strong>Multi-currency analytics &amp; local LLMs</strong> — live quotas (5h + weekly), balances, 24h / 14d spend, and auto-discovery of Ollama / LM Studio / llama.cpp on both server and PC.</li>
-        <li><strong>Plugins &amp; harnesses</strong> — native plugins for Vanilla and each harness, automatic GitHub icon fetching, tags, search sorting, and a built-in settings editor.</li>
+        <li><strong>In-chat harness platform</strong> — built-in <strong>Vanilla</strong> agent harness + pluggable <strong>Claude Code · Codex · OpenCode · Gemini CLI</strong> (in sandbox or on PC) through unified engine routing.</li>
+        <li><strong>Agent workspace &amp; fast search</strong> — subagents with per-agent model selection, mini-chat tabs, full-content search/sorting and peer collaboration, prompt templates, <em>Pull Messages</em> queue, built-in Git panel, ANSI/SSH multi-terminals, inline previews, OS drag-and-drop, and windowed history for huge chats.</li>
+        <li><strong>Multi-currency analytics &amp; local LLMs</strong> — inline account stats, live quotas (5h + weekly), balances, 24h / 14d spend, and auto-discovery of Ollama / LM Studio / llama.cpp on both server and PC.</li>
+        <li><strong>Plugins, MCP &amp; harnesses</strong> — native plugins for Vanilla and each harness, standalone MCP servers, automatic GitHub icon fetching, tags, search sorting, and a built-in settings editor.</li>
         <li><strong>Multi-PC &amp; mobile web</strong> — PC Bridge connects any number of computers to one account (the agent picks the right target automatically), personal settings sync via the server across Desktop and Web, and the Web UI is mobile-ready.</li>
         <li><strong>Session import</strong> — migrate chats, execution steps, and files from Claude Code, Codex, OpenCode, Gemini CLI, Antigravity, Copilot (VS Code), and Z-Code.</li>
       </ul>
@@ -62,8 +62,8 @@
       <ul>
         <li><strong>Unified multi-protocol AI gateway</strong> — <code>/v1/messages</code>, <code>/v1/responses</code>, <code>/v1/chat/completions</code>, and <code>/v1beta</code> with account rotation, failover, graph orchestrators, and ephemeral <code>lg_gw_*</code> tokens.</li>
         <li><strong>Proxy router <code>sing-box</code> / <code>xray</code></strong> — HTTP, SOCKS5, VLESS Reality (<code>finalmask</code>), SS, Trojan, Hysteria2, strict "1 IP per provider" isolation, and DoH.</li>
-        <li><strong>Strict sandbox isolation <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, capability dropping, symlink guards, and command-indexed terminals.</li>
-        <li><strong>Multi-user RBAC &amp; autonomous Self-Updater</strong> — roles, personal API keys, AES-256-GCM vault in PostgreSQL, and self-updates with automatic rollback.</li>
+        <li><strong>Strict sandbox isolation <code>bwrap</code> + UID jail</strong> — mount/PID/IPC/UTS namespaces, capability dropping, read-only <code>/lg-temp</code> attachments, symlink guards, and persistent sandbox/PC/SSH terminals.</li>
+        <li><strong>Multi-user RBAC &amp; autonomous Self-Updater</strong> — roles, multi-token API keys with expiry &amp; token limits, standalone MCP manager, AES-256-GCM vault in PostgreSQL, and self-updates with automatic rollback.</li>
       </ul>
       <p>
         <a href="https://github.com/lesgravity/lessgravity-engine/pkgs/container/lessgravity-engine"><strong>Docker Image (GHCR) →</strong></a>
@@ -102,7 +102,7 @@
         <img src="https://img.shields.io/badge/runtime-server%2024%2F7-27272e?labelColor=0e0e12" alt="Server 24/7"/>
       </p>
       <p>
-        24/7 server plugin: API-token sign-in, full AI session control from Telegram, interactive PC Bridge approvals, live status dashboard, and customizable account quota alerts.
+        24/7 server plugin: API-token sign-in, full AI session control from Telegram, interactive PC Bridge approvals, unlimited multi-PC &amp; country-sorted proxy monitoring, live status dashboard, and 25 customizable notification events.
       </p>
       <p>
         <strong>Install:</strong> <code>Plugins → Install Plugin</code> → <code>https://github.com/lesgravity/lessgravity-tg-bot</code>
